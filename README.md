@@ -1,11 +1,9 @@
 ## Hi there 👋
 
-Senior Software Engineer with over 9 years of experience in web development, covering the full stack from front-end to back-end. Skilled in working with a wide range of architectures — from maintaining legacy monolithic applications without tests to designing and implementing fully tested modern microservices.
+Senior Software Engineer (.NET / Angular) with 9+ years of full-stack experience, from legacy modernization to well-tested microservices.
 
-Proven experience across diverse environments — from agile startups to large enterprises with cross-functional teams — navigating complex architectures and adapting to rapidly evolving technologies.
-
-- 🔭 Currently working on projects involving modern system architectures and highly sophisticated, technically challenging initiatives
-- 🌱 Currently learning Semantic Kernel, working with fine-tuned Large Language Models (LLM) and Small Language Models (SLM), as well as exploring Machine Learning and Artificial Intelligence
+- 🔭 Currently focused on scalable architectures and applied AI/ML, including LLM/SLM fine-tuning, evaluation, and integration.
+- 🌱 Learning Microsoft Semantic Kernel and modern GenAI tooling.
 
 ### 🛠 Tech Stack
 
