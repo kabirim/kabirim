@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Software Engineer with over 9 years of experience in web development, covering the full stack from front-end to back-end. Skilled in working with a wide range of architectures — from maintaining legacy monolithic applications without tests to designing and implementing fully tested modern microservices.
+Senior Software Engineer with over 9+ years of experience in web development, covering the full stack from front-end to back-end. Skilled in working with a wide range of architectures — from maintaining legacy monolithic applications without tests to designing and implementing fully tested modern microservices.
 
 Proven experience across diverse environments — from agile startups to large enterprises with cross-functional teams — navigating complex architectures and adapting to rapidly evolving technologies.
 
